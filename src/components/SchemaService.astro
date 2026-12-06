@@ -15,7 +15,7 @@ const { title, description, url, image = SITE_CONFIG.ogImage, price, areaServed 
 const schema: any = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: `Aluguel de ${title} para Entulho`,
+  name: /entulho/i.test(title) ? title : `Aluguel de ${title} para Entulho`,
   description: description,
   url: url,
   image: `${SITE_CONFIG.domain}${image}`,

@@ -1,5 +1,6 @@
 ---
 title: "Preço de Aluguel de Caçamba no Rio de Janeiro em 2026: Tabela por Tamanho e Bairro"
+seoTitle: "Preço de Aluguel de Caçamba no Rio de Janeiro (2026)"
 description: "Saiba quanto custa o aluguel de caçamba de entulho no Rio de Janeiro. Preços por tamanho, região, tipo de obra e dicas para economizar sem cair em armadilhas."
 pubDate: 2026-07-23
 author: "Ana Paula Costa"

@@ -65,7 +65,7 @@ const telUrl = `tel:${SITE_CONFIG.phoneRaw}`;
             </span>
 
             <h1 class="font-display text-4xl md:text-6xl text-pale uppercase leading-tight mb-6">
-              Aluguel de {servico.data.title} para Entulho
+              {/entulho/i.test(servico.data.title) ? servico.data.title : `Aluguel de ${servico.data.title} para Entulho`}
             </h1>
 
             <p class="text-xl text-pale/50 max-w-3xl">{servico.data.description} Locação com entrega rápida e documentação.</p>
