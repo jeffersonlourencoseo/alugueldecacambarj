@@ -110,7 +110,7 @@ Por isso, vale contratar uma empresa que descarte em local licenciado e entregue
 
 No município do Rio, há dois caminhos principais:
 
-1. **Remoção gratuita da Comlurb:** atende moradores com entulho de pequenas obras. O material deve estar em sacos plásticos de até 20 litros, com no máximo 150 sacos por residência (RIO DE JANEIRO, 2025).
+1. **Remoção gratuita da Comlurb:** atende moradores com entulho de pequenas obras. O material deve estar em sacos plásticos de até 20 litros, com no máximo 150 sacos por residência (RIO DE JANEIRO, 2025). Veja [como solicitar a retirada de entulho pela Comlurb](/blog/como-solicitar-retirada-de-entulho-comlurb/).
 2. **Caçamba particular:** serve para volumes maiores, obras com prazo e quando o entulho não cabe nos limites da remoção gratuita.
 
 Explicamos a diferença entre os dois na página de [retirada de entulho](/servicos/retirada-entulho/). Se a caçamba for o caminho, o guia de [tamanho de caçamba de entulho](/blog/tamanho-de-cacamba-de-entulho/) ajuda a escolher o modelo. Para saber o destino do material, leia sobre [reciclagem de entulho de construção](/blog/reciclagem-entulho-construcao/).

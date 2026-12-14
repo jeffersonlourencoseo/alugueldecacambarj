@@ -44,6 +44,8 @@ Muita gente pesquisa "retirada de entulho grátis" antes de contratar. Esse serv
 - Atendimento de segunda a sábado, em até 10 dias úteis
 - Um novo pedido só pode ser feito 12 dias depois do atendimento anterior
 
+O passo a passo completo, com canais, preparo do material e onde deixar os sacos, está no guia [como solicitar a retirada de entulho pela Comlurb](/blog/como-solicitar-retirada-de-entulho-comlurb/).
+
 **O que a remoção gratuita não cobre:** unidades comerciais, industriais e de prestação de serviço, obras feitas por empreiteira, pessoa jurídica e quantidades acima do limite. Nesses casos, o próprio portal orienta contratar uma empresa de caçamba credenciada.
 
 | Situação | Melhor caminho |
