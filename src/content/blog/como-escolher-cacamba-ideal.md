@@ -31,6 +31,8 @@ Uma forma prática de estimar é calcular a área da reforma e multiplicar pela 
 
 **Dica de ouro**: sempre peça uma caçamba **um pouco maior** que o cálculo. É mais barato pagar por uma unidade maior do que solicitar uma segunda entrega, que gera custo extra de frete e perda de tempo na obra.
 
+Antes de decidir, confira também se a caçamba cabe no local. As medidas em metros de cada modelo estão no guia de [tamanho de caçamba de entulho](/blog/tamanho-de-cacamba-de-entulho/).
+
 ## Caçamba de 3m³: a pequena que resolve muito
 
 A **caçamba de 3m³** é perfeita para **pequenas reformas residenciais**, troca de piso, pintura, limpeza de terrenos pequenos ou remoção de resíduos pós obra em apartamentos. Cabe em garagens, corredores estreitos e até em vagas de estacionamento compactas. Se o espaço na frente da casa é limitado, essa é a melhor opção de **aluguel de caçamba**.

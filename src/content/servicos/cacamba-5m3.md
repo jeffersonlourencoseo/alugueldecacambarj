@@ -19,6 +19,7 @@ Se você está reformando uma casa completa, um comércio, construindo muros ou 
 - **Preço:** a partir de R$ 450 para locação padrão de 7 dias
 - **O que está incluso:** entrega, retirada, nota fiscal e certificado de destinação
 - **Prazo de entrega:** até 24h no Rio de Janeiro
+- **Medidas:** veja comprimento, largura e altura no guia de [tamanho de caçamba de entulho](/blog/tamanho-de-cacamba-de-entulho/)
 
 ## Quando escolher a caçamba de 5m³?
 

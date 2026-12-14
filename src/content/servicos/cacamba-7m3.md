@@ -19,6 +19,7 @@ No Rio de Janeiro, onde obras grandes na Zona Oeste, Zona Norte e regiões indus
 - **Preço:** a partir de R$ 600 para locação padrão de 7 dias
 - **O que está incluso:** entrega, retirada, nota fiscal e certificado de destinação
 - **Prazo de entrega:** até 24h no Rio de Janeiro
+- **Medidas:** veja comprimento, largura e altura no guia de [tamanho de caçamba de entulho](/blog/tamanho-de-cacamba-de-entulho/)
 
 ## Quando usar uma caçamba de 7m³?
 
