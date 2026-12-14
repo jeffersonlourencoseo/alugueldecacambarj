@@ -78,6 +78,8 @@ Nosso serviço de retirada de entulho inclui:
 
 **Não atendemos:** líquidos, produtos químicos, pilhas, baterias, tintas sem tratamento, solventes, materiais inflamáveis, resíduos hospitalares ou tóxicos.
 
+Para entender o que conta como entulho e as classes A, B, C e D da Resolução CONAMA 307, leia o guia [o que é entulho](/blog/o-que-e-entulho/).
+
 ## Como funciona a retirada?
 
 1. Você envia foto e descrição do entulho pelo WhatsApp.

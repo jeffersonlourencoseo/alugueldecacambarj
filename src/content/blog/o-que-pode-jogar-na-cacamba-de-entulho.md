@@ -15,6 +15,8 @@ Entre uma lista e outra existem itens que dependem de combinação, como terra, 
 
 ## O que pode jogar na caçamba de entulho
 
+Se quiser entender antes a definição e as classes, veja o guia [o que é entulho](/blog/o-que-e-entulho/).
+
 A referência no Brasil é a **Resolução CONAMA nº 307/2002** (com alterações posteriores), que separa os resíduos da construção civil em classes. As duas primeiras reúnem o que normalmente sai de uma reforma.
 
 | Classe | O que é | Exemplos |
