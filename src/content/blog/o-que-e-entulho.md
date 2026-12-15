@@ -4,6 +4,7 @@ seoTitle: "O Que É Entulho: Definição, Tipos e Classes"
 description: "Entenda o que é entulho segundo a Resolução CONAMA 307: de onde vem, quais materiais entram, as classes A, B, C e D e a diferença entre entulho e lixo."
 pubDate: 2026-12-14
 author: "CaçambaRápido"
+image: "/images/locacao-de-cacambas.webp"
 keyword: "o que é entulho"
 tags: ["o que é entulho", "resíduos da construção civil", "CONAMA 307", "Rio de Janeiro"]
 ---
@@ -151,6 +152,8 @@ As duas formas estão certas. "Entulho" é o singular, e "entulhos" é o plural.
 
 ## Fontes
 
+<div class="[overflow-wrap:anywhere]">
+
 ABRECON. **Entulho: o que é entulho?** Associação Brasileira para Reciclagem de Resíduos da Construção Civil e Demolição, [s.d.]. Disponível em: https://abrecon.org.br/entulho. Acesso em: 14 dez. 2026.
 
 CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA). **Resolução nº 307, de 5 de julho de 2002**. Estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil. Brasília, DF, 2002. Disponível em: https://licenciamento.cetesb.sp.gov.br/legislacao/federal/resolucoes/2002_Res_CONAMA_307.pdf. Acesso em: 14 dez. 2026.
@@ -160,6 +163,8 @@ CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA). **Resolução nº 348, de 16 de ago
 CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA). **Resolução nº 431, de 24 de maio de 2011**. Altera o art. 3º da Resolução nº 307, estabelecendo nova classificação para o gesso. Brasília, DF, 2011. Disponível em: https://www.legisweb.com.br/legislacao/?id=114767. Acesso em: 14 dez. 2026.
 
 RIO DE JANEIRO (Município). **Remoção de entulho**. Portal Rio 1746, atualizado em 4 dez. 2025. Disponível em: https://www.1746.rio/hc/pt-br/articles/10219766128667-Remo%C3%A7%C3%A3o-de-entulho. Acesso em: 14 dez. 2026.
+
+</div>
 
 <div class="my-8 rounded-2xl bg-safety p-6 text-white shadow-lg">
   <h3 class="text-lg font-bold mb-2">🚛 Tem entulho para tirar da obra?</h3>

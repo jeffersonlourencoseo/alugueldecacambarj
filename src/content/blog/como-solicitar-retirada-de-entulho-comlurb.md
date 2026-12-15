@@ -4,6 +4,7 @@ seoTitle: "Retirada de Entulho pela Comlurb: Como Solicitar"
 description: "Passo a passo para pedir a retirada gratuita de entulho pela Comlurb no 1746: quem pode pedir, limite de 150 sacos, como preparar e quando usar caçamba."
 pubDate: 2026-12-14
 author: "CaçambaRápido"
+image: "/images/cacamba-de-entulho.webp"
 keyword: "como solicitar retirada de entulho pela comlurb"
 tags: ["retirada de entulho Comlurb", "1746", "remoção gratuita", "Rio de Janeiro"]
 ---
@@ -118,9 +119,9 @@ A remoção gratuita resolve bem o entulho de um reparo pequeno. Ela deixa de se
 - **o entulho sai aos poucos** e você não quer ensacar tudo;
 - **a obra gera mais de um tipo de material** ao mesmo tempo.
 
-Os 150 sacos de 20 L somam 3 m³. É o volume de uma caçamba de 3 m³. Para comparar os modelos, veja o guia de [tamanho de caçamba de entulho](/blog/tamanho-de-cacamba-de-entulho/).
+Os 150 sacos de 20 L somam 3 m³. É o volume de uma caçamba de 3 m³. Para saber quanto entulho a sua obra gera, veja [como calcular o volume de entulho](/blog/como-calcular-volume-de-entulho/). Para comparar os modelos, veja o guia de [tamanho de caçamba de entulho](/blog/tamanho-de-cacamba-de-entulho/).
 
-A comparação completa entre o serviço gratuito e o particular está na página de [retirada de entulho](/servicos/retirada-entulho/). Para saber valores, leia [quanto custa alugar uma caçamba no Rio](/blog/quanto-custa-alugar-cacamba/).
+A comparação completa entre o serviço gratuito e o particular está na página de [retirada de entulho](/servicos/retirada-entulho/). Para saber valores, leia [quanto custa alugar uma caçamba no Rio](/blog/quanto-custa-alugar-cacamba/). Para ver também os ecopontos, leia [onde descartar entulho no Rio de Janeiro](/blog/onde-descartar-entulho-rio-de-janeiro/).
 
 ## Resumindo
 
@@ -154,9 +155,13 @@ Só com autorização prévia da Comlurb. Sem ela, o material deve ficar dentro 
 
 ## Fontes
 
+<div class="[overflow-wrap:anywhere]">
+
 RIO DE JANEIRO (Município). **Portal Rio 1746**: canais de atendimento. [s.d.]. Disponível em: https://www.1746.rio/hc/pt-br. Acesso em: 14 dez. 2026.
 
 RIO DE JANEIRO (Município). **Remoção de entulho**. Portal Rio 1746, atualizado em 4 dez. 2025. Disponível em: https://www.1746.rio/hc/pt-br/articles/10219766128667-Remo%C3%A7%C3%A3o-de-entulho. Acesso em: 14 dez. 2026.
+
+</div>
 
 <div class="my-8 rounded-2xl bg-safety p-6 text-white shadow-lg">
   <h3 class="text-lg font-bold mb-2">🚛 Seu entulho passou do limite da remoção gratuita?</h3>

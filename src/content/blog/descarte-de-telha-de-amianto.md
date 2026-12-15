@@ -4,6 +4,7 @@ seoTitle: "Descarte de Telha de Amianto: Onde e Como Fazer"
 description: "Saiba onde descartar telha de amianto: por que ela é resíduo perigoso (classe D), por que não vai na caçamba de entulho comum e quem pode fazer o descarte."
 pubDate: 2026-12-14
 author: "CaçambaRápido"
+image: "/images/cacamba-de-entulho.webp"
 keyword: "onde descartar telha de amianto"
 tags: ["descarte de telha de amianto", "amianto", "resíduo perigoso", "Rio de Janeiro"]
 ---
@@ -84,9 +85,11 @@ Os documentos do descarte também servem para proteger você. O guia [caçamba l
 
 A troca de telhado costuma gerar outros resíduos: madeira do madeiramento, pregos, calhas, restos de argamassa. Esses materiais são entulho comum e podem ir na caçamba.
 
+![Caçamba amarela estacionada na rua com restos de madeira e galhos](/images/cacamba-de-entulho.webp)
+
 O cuidado é manter as telhas de amianto **fora** dela. Combine com a empresa de caçamba que só o entulho comum vai para dentro.
 
-Para estimar quanto entulho comum a obra vai gerar, veja [como calcular o volume de entulho](/blog/como-calcular-volume-de-entulho/). Para entender as classes de resíduos, leia [o que é entulho](/blog/o-que-e-entulho/).
+Para estimar quanto entulho comum a obra vai gerar, veja [como calcular o volume de entulho](/blog/como-calcular-volume-de-entulho/). Para entender as classes de resíduos, leia [o que é entulho](/blog/o-que-e-entulho/). Para ver todos os caminhos do entulho comum, leia [onde descartar entulho no Rio de Janeiro](/blog/onde-descartar-entulho-rio-de-janeiro/).
 
 ## Resumindo
 
@@ -120,6 +123,8 @@ O INCA classifica o amianto como cancerígeno e diz que não há nível seguro d
 
 ## Fontes
 
+<div class="[overflow-wrap:anywhere]">
+
 CETESB. **Ficha de informação toxicológica: amianto**. São Paulo: Companhia Ambiental do Estado de São Paulo, [s.d.]. Disponível em: https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/5e55eb2b-1ab7-44a3-8442-097eb6380ec1/items/d6a3c79b-6f91-40fb-aab6-b6331f740a36/renditions/69f39222-82dd-4b85-8bb4-fafa6aee5f6b?binary=true. Acesso em: 14 dez. 2026.
 
 CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA). **Resolução nº 307, de 5 de julho de 2002**. Estabelece diretrizes, critérios e procedimentos para a gestão dos resíduos da construção civil. Brasília, DF, 2002. Disponível em: https://licenciamento.cetesb.sp.gov.br/legislacao/federal/resolucoes/2002_Res_CONAMA_307.pdf. Acesso em: 14 dez. 2026.
@@ -129,6 +134,8 @@ CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA). **Resolução nº 348, de 16 de ago
 INSTITUTO NACIONAL DE CÂNCER (INCA). **Amianto**. Rio de Janeiro: INCA, atualizado em 3 jul. 2023. Disponível em: https://www.gov.br/inca/pt-br/assuntos/causas-e-prevencao-do-cancer/exposicao-no-trabalho-e-no-ambiente/amianto. Acesso em: 14 dez. 2026.
 
 RIO DE JANEIRO (Município). **Remoção de entulho**. Portal Rio 1746, atualizado em 4 dez. 2025. Disponível em: https://www.1746.rio/hc/pt-br/articles/10219766128667-Remo%C3%A7%C3%A3o-de-entulho. Acesso em: 14 dez. 2026.
+
+</div>
 
 <div class="my-8 rounded-2xl bg-safety p-6 text-white shadow-lg">
   <h3 class="text-lg font-bold mb-2">🚛 Caçamba para o resto da obra</h3>

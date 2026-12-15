@@ -84,6 +84,7 @@ const autorInfo = autores[post.data.author] || autores['CaçambaRápido'];
       authorJobTitle={autorInfo.cargo}
       url={`${SITE_CONFIG.domain}/blog/${post.slug}/`}
       tags={post.data.tags}
+      {...(post.data.image ? { image: post.data.image } : {})}
     />
 
     <section class="py-24 md:py-32">

@@ -4,6 +4,7 @@ seoTitle: "Tamanho de Caçamba de Entulho: Medidas de 3 a 7 m³"
 description: "Veja o tamanho de caçamba de entulho de 3, 4, 5 e 7 m³: comprimento, largura e altura em metros, quantos sacos e latas cabem e por que o peso também conta."
 pubDate: 2026-12-14
 author: "CaçambaRápido"
+image: "/images/cacamba-de-entulho-como-escolher.webp"
 keyword: "tamanho de caçamba de entulho"
 tags: ["tamanho de caçamba de entulho", "medidas", "caçamba estacionária", "Rio de Janeiro"]
 ---
@@ -146,6 +147,8 @@ Não. Material acima da borda pode cair no transporte, e a empresa pode recusar 
 
 ## Fontes
 
+<div class="[overflow-wrap:anywhere]">
+
 AECWEB. Caçambas de entulho: conheça os modelos e saiba como usá-los corretamente. **AECweb**, 21 maio 2018. Disponível em: https://www.aecweb.com.br/revista/materias/cacambas-de-entulho-conheca-os-modelos-e-saiba-como-usa-los-corretamente/17433. Acesso em: 14 dez. 2026.
 
 CONTELURB. **Caçamba estacionária 3m³**. 2025a. Disponível em: https://contelurb.com.br/produtos/construcao-civil/cacamba-estacionaria-3m%C2%B3/. Acesso em: 14 dez. 2026.
@@ -163,6 +166,8 @@ IW8. **Caçamba de entulho estacionária 5m³ para poliguindaste**. [s.d.]. Disp
 RIO DE JANEIRO (Município). **Remoção de entulho**. Portal Rio 1746, atualizado em 4 dez. 2025. Disponível em: https://www.1746.rio/hc/pt-br/articles/10219766128667-Remo%C3%A7%C3%A3o-de-entulho. Acesso em: 14 dez. 2026.
 
 STATERA ENGENHARIA. **Pesos específicos de materiais**. [s.d.]. Disponível em: https://stateraengenharia.com.br/download/Pesos-especificos-materiais.pdf. Acesso em: 14 dez. 2026.
+
+</div>
 
 <div class="my-8 rounded-2xl bg-safety p-6 text-white shadow-lg">
   <h3 class="text-lg font-bold mb-2">🚛 Não sabe qual tamanho pedir?</h3>

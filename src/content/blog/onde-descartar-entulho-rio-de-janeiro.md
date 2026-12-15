@@ -4,6 +4,7 @@ seoTitle: "Onde Descartar Entulho no Rio de Janeiro"
 description: "Saiba onde descartar entulho no Rio de Janeiro: remoção gratuita da Comlurb, ecopontos e caçamba de empresa credenciada, e onde é proibido jogar entulho."
 pubDate: 2026-12-14
 author: "CaçambaRápido"
+image: "/images/carrinho_Limpeza_gml181_1.webp"
 keyword: "onde descartar entulho"
 tags: ["onde descartar entulho", "ecopontos", "Comlurb", "Rio de Janeiro"]
 ---
@@ -103,7 +104,7 @@ Também não coloque entulho no saco de lixo comum. Entulho não é lixo domicil
 
 ## Materiais que pedem descarte próprio
 
-Nem todo resíduo de obra vai para a caçamba comum ou para a remoção gratuita. Os resíduos perigosos, como tintas, solventes, óleos e telhas com amianto, formam a classe D da Resolução CONAMA 307 (CONAMA, 2004). Eles precisam de coleta e destino próprios.
+Nem todo resíduo de obra vai para a caçamba comum ou para a remoção gratuita. Os resíduos perigosos, como tintas, solventes, óleos e telhas com amianto, formam a classe D da Resolução CONAMA 307 (CONAMA, 2004). Eles precisam de coleta e destino próprios. Para telhas, veja o guia de [descarte de telha de amianto](/blog/descarte-de-telha-de-amianto/).
 
 Antes de encher a caçamba, confira a lista de [o que pode jogar na caçamba de entulho](/blog/o-que-pode-jogar-na-cacamba-de-entulho/).
 
@@ -141,6 +142,8 @@ Consulte a lista de empresas credenciadas publicada pela Comlurb, no segmento "C
 
 ## Fontes
 
+<div class="[overflow-wrap:anywhere]">
+
 COMLURB. **Credenciadas**: empresas credenciadas pela Comlurb para realizar os serviços de coleta, transporte, remoção e vazamento de resíduos sólidos no município do Rio de Janeiro. [s.d.]. Disponível em: https://comlurbnet.rio.rj.gov.br/extranet/credenciadas/listacredsEXTRANET.php. Acesso em: 14 dez. 2026.
 
 COMLURB. **Ecopontos**. Companhia Municipal de Limpeza Urbana, atualizado em 15 dez. 2025. Disponível em: https://comlurb.prefeitura.rio/ecopontos/. Acesso em: 14 dez. 2026.
@@ -150,6 +153,8 @@ CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA). **Resolução nº 307, de 5 de julh
 CONSELHO NACIONAL DO MEIO AMBIENTE (CONAMA). **Resolução nº 348, de 16 de agosto de 2004**. Altera a Resolução CONAMA nº 307, incluindo o amianto na classe de resíduos perigosos. Brasília, DF, 2004. Disponível em: https://www.legisweb.com.br/legislacao/?id=100787. Acesso em: 14 dez. 2026.
 
 RIO DE JANEIRO (Município). **Remoção de entulho**. Portal Rio 1746, atualizado em 4 dez. 2025. Disponível em: https://www.1746.rio/hc/pt-br/articles/10219766128667-Remo%C3%A7%C3%A3o-de-entulho. Acesso em: 14 dez. 2026.
+
+</div>
 
 <div class="my-8 rounded-2xl bg-safety p-6 text-white shadow-lg">
   <h3 class="text-lg font-bold mb-2">🚛 Muito entulho para a remoção gratuita?</h3>

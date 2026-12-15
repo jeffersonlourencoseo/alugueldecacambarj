@@ -4,6 +4,7 @@ seoTitle: "Como Calcular o Volume de Entulho e o Peso"
 description: "Aprenda a calcular o volume de entulho em m³ com o empolamento, estimar o peso e saber quantas caçambas pedir. Fórmulas simples e exemplos com parede e piso."
 pubDate: 2026-12-14
 author: "CaçambaRápido"
+image: "/images/cacamba-de-entulho-como-escolher.webp"
 keyword: "como calcular volume de entulho"
 tags: ["como calcular volume de entulho", "empolamento", "peso do entulho", "caçamba"]
 ---
@@ -162,6 +163,8 @@ Divida o volume solto do entulho pela capacidade da caçamba e arredonde para ci
 
 ## Fontes
 
+<div class="[overflow-wrap:anywhere]">
+
 COSTANOBRE, Juliano. Como calcular o volume de entulho na demolição de uma parede de alvenaria. **Costanobre Engenharia**, 1 abr. 2021. Disponível em: https://costanobreengenharia.com.br/calcular-o-volume-de-entulho/. Acesso em: 14 dez. 2026.
 
 GUIA DO CONSTRUTOR. Como calcular o volume de entulho gerado na demolição de uma parede de alvenaria. **Guia do Construtor**, 20 jan. 2026. Disponível em: https://www.guiadoconstrutor.com.br/blog/como-calcular-o-volume-de-entulho-gerado-na-demolicao-de-uma-parede-de-alvenaria. Acesso em: 14 dez. 2026.
@@ -169,6 +172,8 @@ GUIA DO CONSTRUTOR. Como calcular o volume de entulho gerado na demolição de u
 RIO DE JANEIRO (Município). **Remoção de entulho**. Portal Rio 1746, atualizado em 4 dez. 2025. Disponível em: https://www.1746.rio/hc/pt-br/articles/10219766128667-Remo%C3%A7%C3%A3o-de-entulho. Acesso em: 14 dez. 2026.
 
 STATERA ENGENHARIA. **Pesos específicos de materiais**. [s.d.]. Disponível em: https://stateraengenharia.com.br/download/Pesos-especificos-materiais.pdf. Acesso em: 14 dez. 2026.
+
+</div>
 
 <div class="my-8 rounded-2xl bg-safety p-6 text-white shadow-lg">
   <h3 class="text-lg font-bold mb-2">🚛 Quer ajuda com a conta?</h3>
