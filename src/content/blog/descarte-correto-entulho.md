@@ -12,6 +12,8 @@ O **descarte irregular de entulho** é uma infração ambiental grave no Brasil.
 
 Vou detalhar o que diz a lei, como funciona a cadeia de descarte, o que acontece com seu entulho depois da retirada, como evitar multas e como implementar boas práticas de gestão de resíduos na sua obra, condomínio ou empresa.
 
+Se você só quer saber para onde levar o entulho no município, veja o guia [onde descartar entulho no Rio de Janeiro](/blog/onde-descartar-entulho-rio-de-janeiro/).
+
 <div class="my-8 rounded-2xl bg-safety p-6 text-white shadow-lg">
   <h3 class="text-lg font-bold mb-2">🚛 Precisa de caçamba de entulho agora?</h3>
   <p class="text-concrete/70 text-sm mb-4">Orçamento grátis em 30 minutos. Entrega em até 24h no Rio de Janeiro.</p>

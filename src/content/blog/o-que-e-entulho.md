@@ -108,7 +108,7 @@ Por isso, vale contratar uma empresa que descarte em local licenciado e entregue
 
 ## O que fazer com o entulho no Rio de Janeiro
 
-No município do Rio, há dois caminhos principais:
+No município do Rio, há dois caminhos principais (os ecopontos da Comlurb são um terceiro, explicado no guia [onde descartar entulho no Rio de Janeiro](/blog/onde-descartar-entulho-rio-de-janeiro/)):
 
 1. **Remoção gratuita da Comlurb:** atende moradores com entulho de pequenas obras. O material deve estar em sacos plásticos de até 20 litros, com no máximo 150 sacos por residência (RIO DE JANEIRO, 2025). Veja [como solicitar a retirada de entulho pela Comlurb](/blog/como-solicitar-retirada-de-entulho-comlurb/).
 2. **Caçamba particular:** serve para volumes maiores, obras com prazo e quando o entulho não cabe nos limites da remoção gratuita.
