@@ -110,7 +110,7 @@ O tamanho certo depende do volume e do peso do entulho. Use esta referência com
 
 Se ficar entre dois tamanhos, pense no material. Para entulho pesado, a caçamba menor costuma bastar, porque o peso chega antes. Para material leve, prefira a maior.
 
-O guia [como escolher a caçamba ideal](/blog/como-escolher-cacamba-ideal/) mostra como estimar o volume da obra. Para saber o que pode ir na caçamba, leia [o que pode jogar na caçamba de entulho](/blog/o-que-pode-jogar-na-cacamba-de-entulho/).
+Para fazer a conta do volume e do peso, veja [como calcular o volume de entulho](/blog/como-calcular-volume-de-entulho/). O guia [como escolher a caçamba ideal](/blog/como-escolher-cacamba-ideal/) compara os modelos. Para saber o que pode ir na caçamba, leia [o que pode jogar na caçamba de entulho](/blog/o-que-pode-jogar-na-cacamba-de-entulho/).
 
 ## Resumindo
 

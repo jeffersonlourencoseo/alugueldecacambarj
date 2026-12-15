@@ -24,6 +24,8 @@ Antes de solicitar o **aluguel de caçamba**, faça uma estimativa realista do v
 
 Uma forma prática de estimar é calcular a área da reforma e multiplicar pela profundidade média do entulho:
 
+*Os exemplos abaixo usam o volume da parede ou do piso inteiro. Depois de quebrado, o entulho ocupa mais espaço. Veja o passo a passo com empolamento e peso em [como calcular o volume de entulho](/blog/como-calcular-volume-de-entulho/).*
+
 - **Troca de piso em quarto de 3m x 3m**: ~9m² x 0,05m (espessura do piso antigo + argamassa) = ~0,45m³ de entulho. Uma **caçamba de 3m³** é mais que suficiente.
 - **Demolição de parede de 4m x 2,7m**: ~10,8m² x 0,15m (espessura da parede) = ~1,6m³. Considerando perdas e outros resíduos, uma **caçamba de 3m³** ainda atende.
 - **Reforma completa de apartamento de 60m²**: geralmente produz entre 8m³ e 15m³ de entulho. Aqui, uma **caçamba de 5m³** ou **7m³** é mais adequada.
