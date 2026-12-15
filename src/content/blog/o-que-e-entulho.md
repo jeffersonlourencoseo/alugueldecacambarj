@@ -143,7 +143,7 @@ Sim. É resíduo da construção civil de classe B desde a Resolução CONAMA 43
 
 ### Telha de amianto é entulho comum?
 
-Não. Telhas e objetos com amianto são resíduos perigosos de classe D, desde a Resolução CONAMA 348, de 2004. Eles precisam de coleta e destino próprios.
+Não. Telhas e objetos com amianto são resíduos perigosos de classe D, desde a Resolução CONAMA 348, de 2004. Eles precisam de coleta e destino próprios. Veja como fazer o [descarte de telha de amianto](/blog/descarte-de-telha-de-amianto/).
 
 ### Como se escreve: entulho ou entulhos?
 

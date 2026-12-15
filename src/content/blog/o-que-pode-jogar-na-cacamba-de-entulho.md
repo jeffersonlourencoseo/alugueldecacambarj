@@ -26,6 +26,8 @@ A referência no Brasil é a **Resolução CONAMA nº 307/2002** (com alteraçõ
 | C | Sem tecnologia ou viabilidade de reciclagem definida | materiais que não se encaixam nas outras classes |
 | D | Perigoso ou contaminado | tintas, solventes, óleos, materiais com amianto, resíduos contaminados |
 
+Telha de amianto é o caso mais comum de classe D em reforma. Veja como fazer o [descarte de telha de amianto](/blog/descarte-de-telha-de-amianto/).
+
 Estar na classe A ou B não significa que tudo pode ir **misturado na mesma caçamba**. Cada empresa trabalha com o que o local de destinação dela recebe. Por isso, informe no orçamento o que a sua obra vai gerar.
 
 ## O que não pode jogar na caçamba
